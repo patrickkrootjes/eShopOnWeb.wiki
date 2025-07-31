@@ -2,10 +2,12 @@
 
 ```mermaid
  graph LR;
+***
+
 
 subgraph A-LAB PC NLQCUDA8238386
   LabApp
-  subgraph Standaard netwerkkaart van PC
+  subgraph "Standaard netwerkkaart van PC"
     MyKftNet([MyKftNet])
   end 
   subgraph "Extra netwerkkaart"
@@ -22,3 +24,4 @@ Switch <----> Eco2([Metrohm Eco Device<br>169.254.88.8])
 Switch <----> Eco3([Metrohm Eco Device<br>169.254.88.9])
 MyKftNet <----> HeinzNetwork(["Heinz Netwerk"])
 ```
+
